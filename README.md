@@ -4,7 +4,7 @@
 
 ## Играть
 
-[Временное превью Pull Request №1](https://kiraobezjanka-sudo.github.io/circuit-60/pr-preview/pr-1/)
+[Играть в постоянную версию «Контур-60»](https://kiraobezjanka-sudo.github.io/circuit-60/)
 
 ## Цель
 
@@ -38,4 +38,3 @@ npm run build
 ```
 
 Готовая статическая версия создаётся в каталоге `dist/`.
-
